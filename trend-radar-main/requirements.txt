@@ -1,0 +1,17 @@
+# Used by Streamlit Community Cloud. No PyTorch: the image model runs with ONNX Runtime.
+streamlit>=1.40
+requests>=2.31
+feedparser>=6.0
+pillow>=10.0
+imagehash>=4.3
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+python-dotenv>=1.0
+onnxruntime>=1.18
+tokenizers>=0.15
+huggingface_hub>=0.23
+anthropic>=0.40
+PicImageSearch>=3.12
+ddgs>=9.0
+model2vec>=0.4
